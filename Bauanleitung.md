@@ -29,5 +29,17 @@ Auf Lochraster Platine Widerstände, Kondensatoren und Stiftleisten auflöten, m
 3. Pins auf beiden Seiten anlöten, hierzu am besten zuerst eine Ecke an einen der Kontakte löten und ausrichten, dann die restlichen anlöten
 4. Alle Streifen mit dem LED Tester ausprobieren, dazu an einen Streifentester und am Ausgang das Kurze Stück LEDs mit Buchsenleiste anschließen
 
+## Pappgitter Lasern und zusammenbauen
+1. Laser Bauraum klären und in Inkscape eine Leinwand in der Größe anlegen
+2. Leinwand mit 17x Horizontal.svg und 20x Vertikal.svg füllen, möglichst in diesem Verhältnis
+3. Die Konturen der Formen müssen auf 1px stehen und 255,0,0 Rot sein
+4. Auf den Laser hochladen und mit dem passenden Profil für 2mm Graupappe ausschneiden lassen
+5. Zusammenstecken, in eine Richtung nur Vertikal, in die andere nur Horizontal 
+
 ## Folie plottern
-1. Je nach
+1. Plotter hochfahren, Teststück einlegen und einscannen
+2. Testmuster ausschneiden und prüfen ob die Tiefe, der Anpressdruck und die Messerschärfe passen
+3. 42x42cm Blatt einlegen und einscannen
+4. Stencil_13_08_26.eps ausschneiden lassen
+
+## Folie rakeln und auf Plexiglas übertragen
