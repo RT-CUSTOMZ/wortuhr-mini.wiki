@@ -1,5 +1,3 @@
-# Bauanleitung
-
 1. Lötübungen (nach Ermessen)
 2. Komponenten mit der [BOM](/Platinen/BOM/ibom.html) bestücken. (pro Uhr ca. 5h)
 3. Led Streifen (WS2812b) schneiden (18 Leds lang, 19 Streifen pro Uhr) und Stiftleisten anlöten. (pro Uhr ca. 2h)
