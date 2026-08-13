@@ -8,4 +8,5 @@
 - Netzteil: 12V min. 2,5A
 - 114x 2,54mm Stiftleiste, 1,4mm lang
 - Lichtundurchsichtige Klebefolie (min. 40x40cm, z.B. 3M-2080-Wrap-Film BR201)
+- Graupappe für das [Pappgitter](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Pappgitter) (2x750x1000mm pro Uhr)
 - (Schleifpapier für die Platinen)
