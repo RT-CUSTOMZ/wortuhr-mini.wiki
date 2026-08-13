@@ -85,4 +85,7 @@ Nachdem der STM32 erfolgreich vorbereitet ist, wird das ESP8266-WLAN-Modul für 
 3. Die Größe muss ungefähr den Werten aus dem Foto entsprechen.
 
 ## Weitere Einstellungen
-- Wlan: ![Network Settings](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Bilder/Wordclock_wificonfig.png)
+![Network Settings](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Bilder/Wordclock_wificonfig.png)
+### Wlan
+- Im Menü auf Network
+- Dann in der Spalte WLAN Client das Wlan auswählen und in das Key Feld das Passwort eingeben
