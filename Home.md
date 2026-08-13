@@ -2,6 +2,6 @@
 
 ## Inhaltsverzeichnis
 - [Bauanleitung](./Bauanleitung)
-- [Hardware](/hardware)
-- [Software](/software)
+- [Hardware](./Hardware)
+- [Software](./Software)
   - [Hochladen der Icons](#teil-4-hochladen-der-config-dateien)
