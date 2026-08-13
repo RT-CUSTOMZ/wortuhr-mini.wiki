@@ -1,4 +1,3 @@
-# Hardware:
 - [IKEA SANNAHED 35x35cm Rahmen](https://www.ikea.com/de/de/p/sannahed-rahmen-schwarz-80459117/)
 - STM32F103C8T6 BluePill
 - ESP8266-12F
