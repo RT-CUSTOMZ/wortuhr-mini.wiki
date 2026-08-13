@@ -7,3 +7,5 @@
 - [90° Hohlstecker (HSW 21-9)](https://www.reichelt.de/de/de/shop/produkt/hohlstecker_ohne_knickschutz_aussen_5_5_mm_innen_2_1_mm-8664)
 - Netzteil: 12V min. 2,5A
 - 114x 2,54mm Stiftleiste, 1,4mm lang
+- Lichtundurchsichtige Klebefolie (min. 40x40cm, z.B. 3M-2080-Wrap-Film)
+- (Schleifpapier für die Platinen)
