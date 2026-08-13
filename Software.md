@@ -5,9 +5,9 @@
 
 ### Erforderliche Software & Dateien:
 * **STM32CubeProgrammer:** [ST-Link Flashtool herunterladen](https://www.st.com/en/development-tools/stm32cubeprog.html)
-* **Firmware STM32:** [wc24h-stm32f103-ws2812-grb-backwards.hex](https://github.com/RT-CUSTOMZ/wortuhr-mini/software/wc24h-stm32f103-ws2812-grb-backwards.hex)
+* **Firmware STM32:** [wc24h-stm32f103-ws2812-grb-backwards.hex](https://github.com/RT-CUSTOMZ/wortuhr-mini/blob/main/Software/wc24h-stm32f103-ws2812-grb-backwards.hex)
 * **Web-Flasher für ESP:** [ESPHome Web Flasher](https://web.esphome.io/)
-* **Firmware ESP8266:** [ESP-WordClock-4M.bin](https://github.com/RT-CUSTOMZ/wortuhr-mini/Software/ESP-WordClock-4M.bin)
+* **Firmware ESP8266:** [ESP-WordClock-4M.bin](https://github.com/RT-CUSTOMZ/wortuhr-mini/blob/main/Software/ESP-WordClock-4M.bin)
 
 ---
 
@@ -63,7 +63,7 @@ Nachdem der STM32 erfolgreich vorbereitet ist, wird das ESP8266-WLAN-Modul für 
 ### 2.3 ESP8266 Firmware flashen
 1. Öffne im Browser die Seite **[web.esphome.io](https://web.esphome.io/)**.
 2. Klicke auf **Connect** und wähle den COM-Port deines USB-UART-Adapters aus.
-3. Wähle die Datei [ESP-WordClock-4M.bin](https://github.com/RT-CUSTOMZ/wortuhr-mini/Software/ESP-WordClock-4M.bin) aus und starte den Flash-Vorgang.
+3. Wähle die Datei [ESP-WordClock-4M.bin](https://github.com/RT-CUSTOMZ/wortuhr-mini/blob/main/Software/ESP-WordClock-4M.bin) aus und starte den Flash-Vorgang.
 
 ---
 
@@ -80,5 +80,6 @@ Nachdem der STM32 erfolgreich vorbereitet ist, wird das ESP8266-WLAN-Modul für 
 
 ![Hochladen-Anleitung](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Bilder/Wordclock_config-files.png)
 
-1. Auf der Webseite der Uhr auf den Menüpunktk "SPIFFS" gehen
-2. Unten auf der Seite die Dateien wc24h-icon.txt, wc24h-weather.txt & wc24h-tables-local.txt **einzeln** hochladen.
+1. Auf der Webseite der Uhr auf den Menüpunktk "SPIFFS" gehen.
+2. Unten auf der Seite die Dateien [wc24-icon.txt](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Software/tables/wc24h-icon.txt), [wc24h-weather.txt](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Software/tables/wc24h-weather.txt) & [wc24h-tables-local.txt](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Software/tables/wc24h-tables-cw.txt) **einzeln** hochladen.
+3. Die Größe muss ungefähr den Werten aus dem Foto entsprechen.
