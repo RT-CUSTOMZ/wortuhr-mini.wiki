@@ -1,5 +1,3 @@
-# Software:
-
 ### Erforderliche Hardware zum Flashen:
 * **WortUhr-Mini** Board
 * **ST-Link V2 USB-Adapter** (zum Flashen des STM32)
@@ -80,7 +78,7 @@ Nachdem der STM32 erfolgreich vorbereitet ist, wird das ESP8266-WLAN-Modul für 
 
 ## Teil 4: Hochladen der config-Dateien
 
-[Hochladen-Anleitung](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Bilder/Wordclock_config-files.png)
+![Hochladen-Anleitung](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Bilder/Wordclock_config-files.png)
 
 1. Auf der Webseite der Uhr auf den Menüpunktk "SPIFFS" gehen
 2. Unten auf der Seite die Dateien wc24h-icon.txt, wc24h-weather.txt & wc24h-tables-local.txt **einzeln** hochladen.
