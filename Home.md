@@ -4,4 +4,4 @@
 - [Bauanleitung](./Bauanleitung)
 - [Hardware](./Hardware)
 - [Software](./Software)
-  - [Hochladen der Icons](#teil-4-hochladen-der-config-dateien)
+  - [Hochladen der Icons](https://github.com/RT-CUSTOMZ/wortuhr-mini/wiki/Software#teil-4-hochladen-der-config-dateien)
