@@ -5,9 +5,9 @@
 
 ### Erforderliche Software & Dateien:
 * **STM32CubeProgrammer:** [ST-Link Flashtool herunterladen](https://www.st.com/en/development-tools/stm32cubeprog.html)
-* **Firmware STM32:** [wc24h-stm32f103-ws2812-grb-backwards.hex](/software/wc24h-stm32f103-ws2812-grb-backwards.hex)
+* **Firmware STM32:** [wc24h-stm32f103-ws2812-grb-backwards.hex](https://github.com/RT-CUSTOMZ/wortuhr-mini/software/wc24h-stm32f103-ws2812-grb-backwards.hex)
 * **Web-Flasher für ESP:** [ESPHome Web Flasher](https://web.esphome.io/)
-* **Firmware ESP8266:** [ESP-WordClock-4M.bin](/software/ESP-WordClock-4M.bin)
+* **Firmware ESP8266:** [ESP-WordClock-4M.bin](https://github.com/RT-CUSTOMZ/wortuhr-mini/Software/ESP-WordClock-4M.bin)
 
 ---
 
@@ -23,7 +23,7 @@ Der STM32 steuert die LED-Matrix an. Er muss programmiert werden, **bevor** der 
 1. Verbinde den ST-Link V2 Adapter mit dem PC.
 2. Öffne den **STM32CubeProgrammer**.
 3. Klicke oben rechts auf **Connect** (Verbindung über ST-LINK).
-4. Öffne die Firmware-Datei [wc24h-stm32f103-ws2812-grb-backwards.hex](/Software/wc24h-stm32f103-ws2812-grb-backwards.hex).
+4. Öffne die Firmware-Datei [wc24h-stm32f103-ws2812-grb-backwards.hex](https://github.com/RT-CUSTOMZ/wortuhr-mini/Software/wc24h-stm32f103-ws2812-grb-backwards.hex).
 5. Starte den Programmiervorgang (**Download** / **Program**).
 
 ### 1.3 Funktionstest (Ohne ESP8266)
@@ -63,7 +63,7 @@ Nachdem der STM32 erfolgreich vorbereitet ist, wird das ESP8266-WLAN-Modul für 
 ### 2.3 ESP8266 Firmware flashen
 1. Öffne im Browser die Seite **[web.esphome.io](https://web.esphome.io/)**.
 2. Klicke auf **Connect** und wähle den COM-Port deines USB-UART-Adapters aus.
-3. Wähle die Datei [ESP-WordClock-4M.bin](/Software/ESP-WordClock-4M.bin) aus und starte den Flash-Vorgang.
+3. Wähle die Datei [ESP-WordClock-4M.bin](https://github.com/RT-CUSTOMZ/wortuhr-mini/Software/ESP-WordClock-4M.bin) aus und starte den Flash-Vorgang.
 
 ---
 
