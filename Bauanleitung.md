@@ -37,13 +37,24 @@ Auf Lochraster Platine Widerstände, Kondensatoren und Stiftleisten auflöten, m
 5. Zusammenstecken, in eine Richtung nur Vertikal, in die andere nur Horizontal 
 
 ## Plotter hochfahren
-1. ![Plottern_1](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/1Laptopverbinden.jpg | width=100)
-2. ![Plottern_2](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_2.png)
-3. ![Plottern_3](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_3.png)
-4. ![Plottern_4](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_4.png)
-5. ![Plottern_5](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_5.png)
-6. ![Plottern_6](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_6.png)
-7. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_7.png)
+1. ![Plottern_1](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/1Laptopverbinden.jpg)
+2. ![Plottern_2](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/2Klingeeinlegen.jpg)
+3. ![Plottern_3](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/3Plottereinschalten.jpg)
+4. ![Plottern_4](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/4Blatteinlegen1.jpg)
+5. ![Plottern_5](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/5Blatteinlegen2.jpg)
+6. ![Plottern_6](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/6Blatteinlegen3.jpg)
+7. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/7Blatteinlesen1.jpg)
+8. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/8Blatteinlesen2.jpg)
+9. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/9Test1.jpg)
+10. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/10Test2.jpg)
+11. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/11Test3.jpg)
+12. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/12Plottern_1.png)
+13. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/13Plottern_2.png)
+14. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/14Plottern_3.png)
+15. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/15Plottern_4.png)
+16. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/16Plottern_5.png)
+17. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/17Plottern_6.png)
+18. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/18Plottern_7.png)
 
 ## Folie plottern
 1. Plotter hochfahren, Teststück einlegen und einscannen
