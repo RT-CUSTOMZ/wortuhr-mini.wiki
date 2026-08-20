@@ -78,14 +78,14 @@ Nachdem der STM32 erfolgreich vorbereitet ist, wird das ESP8266-WLAN-Modul für 
 
 ## Teil 4: Hochladen der config-Dateien
 
-![Hochladen-Anleitung](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Wordclock_config-files.png)
+![Hochladen-Anleitung](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Finales Einrichten/Wordclock_config-files.png)
 
 1. Auf der Webseite der Uhr auf den Menüpunktk "SPIFFS" gehen.
 2. Unten auf der Seite die Dateien [wc24-icon.txt](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Software/tables/wc24h-icon.txt), [wc24h-weather.txt](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Software/tables/wc24h-weather.txt) & [wc24h-tables-local.txt](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Software/tables/wc24h-tables-cw.txt) **einzeln** hochladen.
 3. Die Größe muss ungefähr den Werten aus dem Foto entsprechen.
 
 ## Weitere Einstellungen
-![Network Settings](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Wordclock_wificonfig.png)
+![Network Settings](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Finales Einrichten/Wordclock_wificonfig.png)
 ### Wlan
 - Im Menü auf Network
 - Dann in der Spalte WLAN Client das Wlan auswählen und in das Key Feld das Passwort eingeben
