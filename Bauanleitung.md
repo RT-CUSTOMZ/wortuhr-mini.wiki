@@ -37,7 +37,7 @@ Auf Lochraster Platine Widerstände, Kondensatoren und Stiftleisten auflöten, m
 5. Zusammenstecken, in eine Richtung nur Vertikal, in die andere nur Horizontal 
 
 ## Plotter hochfahren
-1. ![Plottern_1](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/1 Laptop verbinden.jpg)
+1. ![Plottern_1](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern/1Laptopverbinden.jpg)
 2. ![Plottern_2](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_2.png)
 3. ![Plottern_3](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_3.png)
 4. ![Plottern_4](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_4.png)
