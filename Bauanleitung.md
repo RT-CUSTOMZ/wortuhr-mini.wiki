@@ -3,7 +3,7 @@
 3. [LED Streifen](#led-streifen) (WS2812b) schneiden (18 Leds lang, 19 Streifen pro Uhr) und Stiftleisten anlöten. (pro Uhr ca. 2h)
 4. [Software](https://github.com/RT-CUSTOMZ/wortuhr-mini/wiki/Software) Flashen. (pro Uhr ca. 30min)
 5. [Pappgitter](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Pappgitter) lasern und zusammenstecken. (pro Uhr ca. 3h)
-6. [Folie plottern](https://github.com/RT-CUSTOMZ/wortuhr-mini/tree/main/Buchstabenmatrix). (pro Uhr ca. 30min)
+6. [Folie plottern](#folie-plottern) [und rakeln](#folie-rakeln). (pro Uhr ca. 30min)
 7. Folie auf Bilderrahmen übertragen. (pro Uhr ca. 3h)
 8. Alle Einzelteile zusammenfügen. (pro Uhr ca. 1h)
 9. Die Dateien auf den ESP hochladen
