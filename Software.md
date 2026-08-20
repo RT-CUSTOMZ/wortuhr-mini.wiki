@@ -23,7 +23,7 @@ Der STM32 steuert die LED-Matrix an. Er muss programmiert werden, **bevor** der 
 1. Verbinde den ST-Link V2 Adapter mit dem PC.
 2. Öffne den **STM32CubeProgrammer**.
 3. Klicke oben rechts auf **Connect** (Verbindung über ST-LINK).
-4. Öffne die Firmware-Datei [wc24h-stm32f103-ws2812-grb-backwards.hex](https://github.com/RT-CUSTOMZ/wortuhr-mini/Software/wc24h-stm32f103-ws2812-grb-backwards.hex).
+4. Öffne die Firmware-Datei [wc24h-stm32f103-ws2812-grb-backwards.hex](https://github.com/RT-CUSTOMZ/wortuhr-mini/blob/main/Software/wc24h-stm32f103-ws2812-grb-backwards.hex).
 5. Starte den Programmiervorgang (**Download** / **Program**).
 
 ### 1.3 Funktionstest (Ohne ESP8266)
