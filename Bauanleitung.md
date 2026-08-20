@@ -36,6 +36,15 @@ Auf Lochraster Platine Widerstände, Kondensatoren und Stiftleisten auflöten, m
 4. Auf den Laser hochladen und mit dem passenden Profil für 2mm Graupappe ausschneiden lassen
 5. Zusammenstecken, in eine Richtung nur Vertikal, in die andere nur Horizontal 
 
+## Plotter hochfahren
+1. ![Plottern_1](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_1.png)
+2. ![Plottern_2](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_2.png)
+3. ![Plottern_3](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_3.png)
+4. ![Plottern_4](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_4.png)
+5. ![Plottern_5](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_5.png)
+6. ![Plottern_6](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_6.png)
+7. ![Plottern_7](https://raw.githubusercontent.com/RT-CUSTOMZ/wortuhr-mini/refs/heads/main/Bilder/Plottern_7.png)
+
 ## Folie plottern
 1. Plotter hochfahren, Teststück einlegen und einscannen
 2. Testmuster ausschneiden und prüfen ob die Tiefe, der Anpressdruck und die Messerschärfe passen
